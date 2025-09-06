@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciador de Publicações</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerenciador de Publicações</h1>
+        <form id="eventForm">
+            <input type="text" id="title" placeholder="Título da publicação" required>
+            <textarea id="description" placeholder="Descrição"></textarea>
+            <input type="datetime-local" id="date" required>
+            <button type="submit">Agendar Publicação</button>
+        </form>
+        <h2>Próximas Publicações</h2>
+        <ul id="eventsList"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
